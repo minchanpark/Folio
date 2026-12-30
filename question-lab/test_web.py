@@ -1,0 +1,20 @@
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    b=p.chromium.launch(channel='chrome',headless=True)
+    tab=b.new_page()
+    tab.on('pageerror',lambda e:print('ERROR',e))
+    tab.goto('http://127.0.0.1:8766/')
+    tab.select_option('#case','04')
+    print(tab.locator('#summary').inner_text()[:140])
+    tab.fill('#q','이렇게 한꺼번에 다 비교하는 대신 내용으로 찾는 건 뭐야?')
+    tab.click('#ask button')
+    tab.wait_for_selector('#new .grid',timeout=60000)
+    print(tab.locator('#new').inner_text()[:290])
+    tab.select_option('#type','other')
+    assert len(tab.locator('#case option').all())==12
+    tab.select_option('#type','vague')
+    assert '되묻기' in tab.locator('#result').inner_text()
+    tab.set_viewport_size({'width':390,'height':800})
+    tab.select_option('#type','local')
+    print('mobile',tab.evaluate('document.documentElement.scrollWidth'))
+    b.close()

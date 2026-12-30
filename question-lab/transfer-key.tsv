@@ -1,0 +1,12 @@
+33	replace:5,replace:6,paging:24	demand paging
+34	paging:22,paging:32	tlb miss|tlb reload|tlb refill|reloading the tlb|tlb management|managing tlb|tb miss
+35	replace:17	free list|free page|free physical page|free frame|eviction|page buffering
+36	paging:38,paging:40	sharing|shared page|shared physical|shared memory
+37	replace:14	clock|second chance|nru
+38	replace:21	working set
+39	10-virtual-memory:18	demand paging
+40	10-virtual-memory:38,10-virtual-memory:39	page replacement|victim frame
+41	10-virtual-memory:22	page fault|invalid reference|valid invalid
+42	10-virtual-memory:72,10-virtual-memory:73	memory mapped file|memory mapping|file mapping|mapped file
+43	10-virtual-memory:45	lru|least recently used|counter implementation|timestamp
+44	10-virtual-memory:13,10-virtual-memory:76	page size|4kb|4 kb|page granularity

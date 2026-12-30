@@ -1,0 +1,32 @@
+{
+  "name": "folio-prototype",
+  "version": "1.0.0",
+  "description": "Local PDF study reader with grounded Q&A and side-by-side comparison",
+  "scripts": {
+    "test": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "start": "./start.sh"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/source-serif-4": "^6.0.2",
+    "lucide-react": "^1.96.0",
+    "pdfjs-dist": "^6.5.438",
+    "pretendard": "^1.3.9",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "private": true
+}

@@ -1,0 +1,40 @@
+term	C	C52	3C model의 세 종류 cache miss는?
+term	V	V47	LFU와 MFU counting algorithms의 차이
+term	P	P4,P6,P7	Two-level page tables의 구조는?
+term	R	R14	LRU Clock에서 시계 바늘은 어떻게 이동해?
+term	C	C58	Write buffer를 쓰는 목적은?
+term	V	V71	NUMA에서 메모리 접근 비용은?
+term	R	R24	Page Fault Frequency (PFF)로 메모리 할당을 조절하는 법
+term	C	C55	Inclusion과 exclusion의 차이는?
+term	P	P37	shm_open과 shm_unlink의 함수 원형
+term	V	V60	DRAM은 비트를 어떻게 저장해?
+phrase	C	C56	값을 바꾸자마자 하위 메모리에 반영할까, 나중에 쫓아낼 때 반영할까?
+phrase	R	R12	앞으로의 접근을 모를 때 과거에 가장 오랫동안 쓰지 않은 걸 내보내는 방식은?
+phrase	P	P23	운영체제가 주소 변환 정보를 고치고 나서 예전에 기억해 둔 변환은 어떻게 해?
+phrase	C	C15,C16,C17	실패할 확률과 추가 지연을 이용해 평균 접근 시간을 계산하려면?
+phrase	V	V43	미래를 다 안다면 어느 항목을 쫓아내는 게 가장 좋을까?
+phrase	P	P36,P38,P40	두 프로세스가 서로 다른 주소를 써도 같은 물리 공간을 보게 하려면?
+phrase	R	R8	메모리에서 밀려난 데이터는 디스크 어디에 보관돼?
+phrase	V	V42,V41	공간을 더 줬는데도 오히려 부재 횟수가 늘어날 수 있어?
+phrase	C	C57	데이터를 쓰려는데 캐시에 없다면 그 블록을 새로 가져와야 할까?
+phrase	R	R18	바로 버리지 않고 참조된 항목에게 한 번 더 기회를 주는 방식은?
+pair	CR	C50/R12	캐시와 운영체제의 LRU 교체 대상은 각각 뭐야?
+pair	VP	V68/P41,P44	Copy on Write에서 부모와 자식이 언제 복사하는지 두 강의로 비교해 줘
+pair	VP	V27/P17,P18,P19	주소 변환을 빠르게 해 주는 TLB를 두 과목에서 어떻게 설명해?
+pair	VR	V50,V51,V52/R25	Thrashing이 발생하면 실제 작업보다 무엇에 시간을 쓰게 돼? 두 강의 비교
+pair	VP	V72,V73/P45,P48,P49,P50	Memory mapped files의 파일 접근 방식을 두 과목에서 찾아줘
+pair	VR	V54/R20,R21	Working set은 최근 사용한 범위를 어떻게 정하나? 두 강의에서 찾아줘
+pair	VP	V22,V24/P27,P34	Page fault 처리 과정을 두 수업에서 비교해 줘
+pair	VR	V41,V42/R11	FIFO 교체 정책을 두 과목에서 어떻게 설명해?
+pair	CR	C13,C12/R4	지역성은 캐시와 페이징에서 각각 왜 중요해?
+pair	VR	V46/R13,R14,R18	참조 비트로 최근 사용 여부를 근사하는 방법을 두 수업에서 비교해 줘
+missing	C	-	캐시와 운영체제의 LRU 교체 대상은 각각 뭐야?
+missing	R	-	두 과목의 working set 정의를 비교해 줘
+missing	P	-	컴퓨터구조와 운영체제에서 TLB를 비교해 줘
+missing	V	-	두 과목에서 FIFO 페이지 교체를 비교해 줘
+missing	P	-	두 수업의 copy on write를 대조해 줘
+missing	CR	-	데이터베이스 트랜잭션 격리 수준 4단계는?
+missing	VP	-	이 강의에서 제시한 파이썬 데코레이터 코드는?
+missing	CVPR	-	이 수업의 기말고사 시험장 호수와 입실 시각은?
+missing	PR	-	이 자료에서 설명한 TCP 혼잡 제어 알고리즘의 이름은?
+missing	CVPR	-	이 강의에서 소개한 행렬식 전개 공식을 알려 줘

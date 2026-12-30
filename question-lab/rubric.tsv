@@ -1,0 +1,32 @@
+01	09-caches:26	direct mapped|direct mapping
+02	09-caches:28,09-caches:46	fully associative|full associativity|fully associativity
+03	09-caches:44,09-caches:45,09-caches:27	set associative|set associativity|two way|2 way
+04	09-caches:75,09-caches:76	content addressable|cam|associative memory
+05	09-caches:67,09-caches:68,10-virtual-memory:59	sram|static random access|static ram|cross coupled inverter
+06	09-caches:61	tag overhead|tag storage|cache capacity|cost of tags|cache size
+07	10-virtual-memory:22	page fault|invalid reference|invalid bit|invalid page
+08	10-virtual-memory:31	physical cache|physical address|physically indexed
+09	10-virtual-memory:32,10-virtual-memory:33	virtually indexed|virtual physical|vipt|parallel cache|parallel address translation
+10	10-virtual-memory:49,replace:17	page buffering|free frame|free page|free list|free physical page|background eviction|preemptive eviction
+11	10-virtual-memory:60	dram|dynamic ram|dynamic random access|capacitor
+12	10-virtual-memory:63	memory bus|clock frequency|dram frequency|memory frequency|memory clock|bus speed
+13	paging:16	user mode|kernel mode|kernel address space|memory protection|privilege
+14	paging:32,paging:22,10-virtual-memory:28	tlb miss|tlb reload|tlb refill|reloading the tlb|tlb management|tlb handling|managing tlb
+15	paging:34	protection fault|protection violation|permission fault|access violation|protection bit
+16	paging:38,paging:40	page sharing|sharing pages|shared memory|shared page|shared physical|sharing memory
+17	paging:49	physical contiguity|contiguous physical|physical memory|physical page|non contiguous|mapped file|file mapping|memory mapped
+18	paging:51	program loading|executable mapping|executable loading|loading programs|loading executables
+19	replace:17,10-virtual-memory:49	page buffering|free frame|free page|free list|free physical page|background eviction|preemptive eviction
+20	replace:20,replace:21,10-virtual-memory:54	working set
+21	replace:24	page fault frequency|pff|page fault rate
+22	replace:14	clock|second chance|nru|not recently used
+23	09-caches:30,09-caches:31	tag|tagging
+24	paging:33	recursive fault|recursive page fault|nested page fault|page table fault|page table paging|page table page fault
+25	-	-
+26	-	-
+27	-	-
+28	-	-
+29	-	-
+30	-	-
+31	-	-
+32	-	-

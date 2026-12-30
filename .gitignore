@@ -1,0 +1,31 @@
+# Local projects, recovery notes and private fixtures
+/folio-dev/
+/RECOVERY.md
+/sources/
+/folio-prototype/tests/report_qa.py
+/philosophy/analysis.json
+
+# User documents, indexes, weights and credentials
+data/
+*.pdf
+*.gguf
+*.part
+*.db
+*.db-*
+*.sqlite*
+*.zip
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies, caches and build output
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+node_modules/
+dist/
+*.log

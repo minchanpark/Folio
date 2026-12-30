@@ -1,0 +1,491 @@
+.chatColumn .fc-header {
+  height: var(--bar);
+  border-bottom: 1px solid var(--line);
+  padding: 0 12px 0 16px;
+}
+.chatColumn .panelTabs {
+  display: flex;
+  height: 100%;
+  margin-right: auto;
+  gap: 16px;
+}
+.chatColumn .panelTabs button {
+  width: auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 620;
+  color: #737b78;
+  border-radius: 0;
+  position: relative;
+}
+.chatColumn .panelTabs button:is([aria-pressed="true"], :hover) {
+  background: none;
+  color: var(--green);
+}
+.panelTabs button[aria-pressed="true"]::after {
+  position: absolute;
+  content: "";
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--green);
+}
+.panelTabs small,
+.linkChips small,
+.discoveryList small {
+  font-size: 11px;
+  background: #eef2f0;
+  border-radius: 6px;
+  line-height: 17px;
+  padding: 0 5px;
+  color: #60786e;
+  font-weight: 620;
+}
+.panelTabs [aria-pressed="true"] small {
+  background: var(--soft);
+  color: var(--green);
+}
+.linksPane,
+.linkBody {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+.linkBody {
+  flex: 1;
+}
+.linkScroll {
+  flex: 1;
+  overflow: auto;
+  padding: 21px 19px 10px;
+  scrollbar-width: thin;
+}
+.linkHeading {
+  font-size: 14px;
+  font-weight: 670;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+.linkHeading small {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+.linkChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.linkChips button {
+  font-size: 12px;
+  line-height: 17px;
+  border: 1px solid #e0e6e2;
+  border-radius: 9px;
+  gap: 6px;
+  padding: 6px 8px 6px 10px;
+  color: #45514c;
+  font-weight: 530;
+  overflow-wrap: anywhere;
+}
+.linkChips button[aria-pressed="true"],
+.linkChips button:hover {
+  color: var(--green);
+  background: #eef8f3;
+  border-color: #8bbbab;
+}
+.linkChips button[aria-pressed="true"] small {
+  background: #cfe9de;
+  color: var(--green);
+}
+.branchMap,
+.discoverySummary {
+  border-radius: 13px;
+  margin: 17px 0 24px;
+  background:
+    radial-gradient(#cedfd6 0.8px, transparent 0.9px) center/13px 13px,
+    #f4f8f5;
+  padding: 17px 8px 15px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.branchMap > b,
+.bridgeChip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 20px;
+  color: white;
+  background: var(--green);
+  font-weight: 580;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  box-shadow: 0 2px 5px #14372619;
+}
+.branchMap > svg {
+  height: 32px;
+  width: 100%;
+  margin-bottom: 3px;
+}
+.branchMap > div {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+}
+.branchMap button {
+  gap: 4px;
+  line-height: 1.4;
+  background: #fff;
+  color: #355649;
+  min-width: 0;
+  border: 1px solid #d4e4db;
+  box-shadow: 0 1px 3px #14372609;
+  border-radius: 8px;
+  font-size: 11.5px;
+  padding: 6px 7px;
+  margin: 0 2px;
+  font-weight: 580;
+}
+.branchMap button:hover,
+.linkCard:hover {
+  border-color: #8ebca9;
+}
+.branchMap span,
+.linkMeta span,
+.linkCard strong,
+.askLink span,
+.bridgeSide b,
+.bridgeSide small,
+.bridgeChip span,
+.discoveryList span,
+.discoveryList b {
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  min-width: 0;
+}
+.linkCard {
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 15px 15px 10px;
+  margin: 0 0 12px;
+  transition: border-color 0.15s;
+}
+.linkMeta,
+.linkActions,
+.linkActions button,
+.openPair,
+.askLink button,
+.finishUpload {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.linkMeta {
+  font-size: 12px;
+  color: #67736e;
+}
+.linkMeta svg {
+  color: var(--green);
+}
+.linkMeta small {
+  font-size: 12px;
+  margin-left: auto;
+  white-space: nowrap;
+  color: var(--green);
+  font-weight: 570;
+}
+.linkCard strong {
+  font-size: 14px;
+  font-weight: 630;
+  margin: 10px 0 6px;
+  letter-spacing: -0.02em;
+}
+.linkCard p {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #56605c;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  margin: 0 0 10px;
+}
+.linkCard mark {
+  color: #124938;
+  background: #daeee4;
+  padding: 0 1px;
+  border-radius: 2px;
+  font-weight: 550;
+}
+.linkActions {
+  justify-content: space-between;
+  border-top: 1px solid #edf0ed;
+  padding-top: 9px;
+  font-size: 12px;
+  color: #606c66;
+}
+.linkActions button:hover {
+  color: var(--green);
+}
+.openPair {
+  font-size: 12px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  color: var(--green);
+  font-weight: 600;
+  background: #edf6f1;
+  flex: none;
+}
+.openPair:hover:not(:disabled),
+.askLink button:hover {
+  background: var(--soft);
+}
+.askLink {
+  padding: 13px 18px;
+  border-top: 1px solid var(--line);
+}
+.askLink button,
+.finishUpload {
+  width: 100%;
+  height: 41px;
+  font-weight: 600;
+  font-size: 13px;
+  background: #f1f7f4;
+  color: var(--green);
+  border-radius: 10px;
+}
+.askLink span {
+  max-width: 49%;
+  margin-right: -5px;
+}
+.linkStatus {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #68756f;
+  justify-content: center;
+  line-height: 1.6;
+  gap: 12px;
+  padding: 48px 30px;
+  font-size: 14px;
+  word-break: keep-all;
+}
+.linkStatus svg {
+  color: #6e9c88;
+}
+.bridge {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 10% auto 10% minmax(0, 1fr);
+  align-items: center;
+  background: linear-gradient(105deg, #f4f8f6, #eaf5ef, #f4f8f6);
+  padding: 11px 20px;
+  gap: 12px;
+  border-bottom: 1px solid #dce9e2;
+  color: #214a3b;
+  container-type: inline-size;
+}
+.bridgeSide:first-child {
+  text-align: right;
+}
+.bridgeSide small,
+.bridge > small {
+  font-size: 11px;
+  color: #537d6c;
+  font-weight: 550;
+}
+.bridgeSide b {
+  font-size: 13px;
+  font-weight: 640;
+  margin-top: 3px;
+}
+.bridge i {
+  height: 1px;
+  background: #78aa96;
+  position: relative;
+}
+.bridge i:before,
+.bridge i:after {
+  content: "";
+  background: #44866e;
+  position: absolute;
+  top: -2px;
+  height: 5px;
+  width: 5px;
+  border-radius: 50%;
+  left: -2px;
+}
+.bridge i:after {
+  left: auto;
+  right: -2px;
+}
+.bridgeChip {
+  position: relative;
+  max-width: 26cqw;
+}
+.bridgeChip select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.bridgeChip:focus-within {
+  outline: 2px solid #4cac91;
+  outline-offset: 2px;
+}
+.discoverySummary {
+  margin: 0 0 10px;
+  color: var(--green);
+  gap: 7px;
+  text-align: center;
+}
+.discoverySummary b {
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+.discoverySummary span {
+  font-size: 13px;
+  color: #425a50;
+}
+.discoveryList {
+  max-height: 34vh;
+  overflow: auto;
+}
+.discoveryList > div {
+  display: flex;
+  align-items: center;
+  padding: 11px 5px;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.discoveryList button:first-child {
+  display: block;
+  text-align: left;
+  min-width: 0;
+  flex: 1;
+}
+.discoveryList button:hover b {
+  color: var(--green);
+}
+.discoveryList b {
+  font-weight: 620;
+}
+.discoveryList span {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #62736b;
+}
+.discoveryList span svg {
+  vertical-align: middle;
+}
+.finishUpload {
+  background: var(--green);
+  color: white;
+  margin-top: 16px;
+}
+.finishUpload:hover {
+  background: #104f3c;
+}
+@media (max-width: 1079px) {
+  .chatColumn .fc-header {
+    padding: 0 8px 0 12px;
+  }
+  .chatColumn .panelTabs {
+    gap: 12px;
+  }
+  .linkScroll {
+    padding: 16px 14px;
+  }
+}
+@media (max-width: 750px) {
+  .bridge {
+    gap: 6px;
+    padding: 9px;
+    grid-template-columns: minmax(0, 1fr) 4% auto 4% minmax(0, 1fr);
+  }
+  .bridgeSide b {
+    font-size: 11px;
+  }
+  .bridgeChip {
+    padding: 6px 8px;
+    gap: 3px;
+    font-size: 12px;
+  }
+  .discoveryList .openPair {
+    padding: 7px;
+  }
+  .bridge > small {
+    font-size: 10px;
+  }
+}
+.panes {
+  position: relative;
+}
+.bridgeChip button {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 5px;
+}
+.bridgeChip label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+}
+.bridgeChip:has(button[aria-pressed="true"]) {
+  box-shadow: 0 0 0 3px #bdddcf;
+}
+
+.threadLine {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+.threadLine g {
+  opacity: 0;
+  transition: opacity 0.18s;
+}
+.bridge:has(
+    .bridgeChip:hover,
+    .bridgeChip button:focus-visible,
+    .bridgeChip button[aria-pressed="true"]
+  )
+  + .panes
+  .threadLine
+  g {
+  opacity: 1 !important;
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 751px) {
+  .threadLine g {
+    animation: revealThread 2.6s ease-out;
+  }
+  @keyframes revealThread {
+    0% {
+      opacity: 0;
+    }
+    12%,
+    80% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+}
